@@ -1,0 +1,2388 @@
+/* MENU PRINCIPAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.menu {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+body.menu header {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 25px 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Bande décorative en bas du header */
+body.menu header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #ffd700, #ff6b6b, #667eea, #ffd700);
+}
+
+body.menu header .Z {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* ================= SECTION A (titre "Qui suis-je ?") ================= */
+body.menu section.A {
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+}
+
+body.menu section.A .A1 {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 50px;
+    padding: 14px 30px;
+    max-width: 420px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+body.menu section.A .A1:hover {
+    transform: scale(1.04);
+}
+
+body.menu section.A .A1 p {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #764ba2;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* ================= SECTION B (grille des cartes) ================= */
+body.menu section.B {
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    flex: 1;
+}
+
+/* Carte générique */
+body.menu section.B > div {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    padding: 15px;
+    cursor: pointer;
+}
+
+body.menu section.B > div:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+body.menu section.B > div a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+body.menu section.B > div img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+    display: block;
+}
+
+body.menu section.B > div:hover img {
+    transform: scale(1.08);
+}
+
+/* Ombres colorées différentes par carte au survol */
+body.menu section.B .a:hover { box-shadow: 0 20px 45px rgba(102, 126, 234, 0.55); }
+body.menu section.B .b:hover { box-shadow: 0 20px 45px rgba(118, 75, 162, 0.55); }
+body.menu section.B .c:hover { box-shadow: 0 20px 45px rgba(255, 107, 107, 0.55); }
+body.menu section.B .d:hover { box-shadow: 0 20px 45px rgba(255, 215, 0, 0.65); }
+body.menu section.B .e:hover { box-shadow: 0 20px 45px rgba(46, 204, 113, 0.55); }
+body.menu section.B .f:hover { box-shadow: 0 20px 45px rgba(52, 152, 219, 0.55); }
+body.menu section.B .g:hover { box-shadow: 0 20px 45px rgba(155, 89, 182, 0.55); }
+
+/* ================= FOOTER ================= */
+body.menu footer {
+    width: 100%;
+    background: linear-gradient(135deg, #764ba2, #667eea);
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+body.menu footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffd700, #ff6b6b, #667eea, #ffd700);
+}
+
+body.menu footer .Y {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 768px) {
+    body.menu header .Z {
+        font-size: 1.4rem;
+    }
+
+    body.menu section.A .A1 {
+        padding: 12px 20px;
+        max-width: 320px;
+    }
+
+    body.menu section.A .A1 p {
+        font-size: 1.05rem;
+    }
+
+    body.menu section.B {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    body.menu section.B > div {
+        padding: 10px;
+    }
+
+    body.menu footer .Y {
+        font-size: 0.85rem;
+    }
+}
+
+/* ================= RESPONSIVE : PETITS ÉCRANS ================= */
+@media (max-width: 480px) {
+    body.menu header {
+        padding: 18px 15px;
+    }
+
+    body.menu header .Z {
+        font-size: 1.15rem;
+        letter-spacing: 1px;
+    }
+
+    body.menu section.A {
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+
+    body.menu section.B {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    body.menu section.B > div {
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    body.menu footer {
+        padding: 15px 12px;
+    }
+
+    body.menu footer .Y {
+        font-size: 0.78rem;
+        letter-spacing: 0.5px;
+    }
+}
+
+/* IDENTITE*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.body-identite {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333;
+}
+
+/* ================= TITRE ================= */
+body.body-identite h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+    position: relative;
+    padding-bottom: 15px;
+}
+
+body.body-identite h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #ffd700, #ff6b6b, #667eea);
+}
+
+/* ================= TABLEAU ================= */
+body.body-identite .table-identite {
+    width: 100%;
+    max-width: 1400px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    table-layout: auto;
+    /* Scroll horizontal si nécessaire sur écran moyen */
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* On garde le comportement tableau pour thead/tbody */
+body.body-identite .table-identite thead,
+body.body-identite .table-identite tbody {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+/* ---------- En-tête ---------- */
+body.body-identite .table-identite thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+body.body-identite .table-identite thead th {
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 14px 10px;
+    text-align: center;
+    vertical-align: middle;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+    line-height: 1.3;
+    min-width: 120px;
+}
+
+body.body-identite .table-identite thead th:last-child {
+    border-right: none;
+}
+
+/* ---------- Ligne de données ---------- */
+body.body-identite .table-identite tbody tr {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+body.body-identite .table-identite tbody tr:hover {
+    background: #eef1ff;
+}
+
+body.body-identite .table-identite tbody td {
+    padding: 16px 10px;
+    text-align: center;
+    color: #333;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    border-right: 1px solid #e6e9f5;
+    border-bottom: 1px solid #e6e9f5;
+    vertical-align: middle;
+    word-wrap: break-word;
+}
+
+body.body-identite .table-identite tbody td:last-child {
+    border-right: none;
+}
+
+/* ---------- Colonne "Nom" mise en valeur ---------- */
+body.body-identite .table-identite tbody td:nth-child(1) {
+    font-weight: 700;
+    color: #764ba2;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    background: #f3f0ff;
+}
+
+/* ---------- Colonne "Rang" (dernière) ---------- */
+body.body-identite .table-identite tbody td:nth-child(11) {
+    font-weight: 700;
+    color: #667eea;
+    font-size: 1rem;
+}
+
+/* ---------- Cellule "frères" (texte long) ---------- */
+body.body-identite .table-identite tbody td.col-freres {
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 1100px) {
+    body.body-identite h2 {
+        font-size: 1.4rem;
+        letter-spacing: 2px;
+    }
+
+    body.body-identite .table-identite thead th {
+        font-size: 0.7rem;
+        padding: 12px 8px;
+        min-width: 100px;
+    }
+
+    body.body-identite .table-identite tbody td {
+        font-size: 0.78rem;
+        padding: 12px 8px;
+    }
+}
+
+/* ================= RESPONSIVE : MOBILE (cartes empilées) ================= */
+@media (max-width: 768px) {
+    body.body-identite {
+        padding: 25px 12px;
+    }
+
+    body.body-identite h2 {
+        font-size: 1.15rem;
+        letter-spacing: 1.5px;
+    }
+
+    body.body-identite .table-identite {
+        display: block;
+        overflow-x: visible;
+        background: transparent;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    body.body-identite .table-identite thead {
+        display: none;
+    }
+
+    body.body-identite .table-identite tbody {
+        display: block;
+        width: 100%;
+    }
+
+    body.body-identite .table-identite tbody tr {
+        display: block;
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+        margin-bottom: 18px;
+        padding: 8px;
+        overflow: hidden;
+    }
+
+    body.body-identite .table-identite tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        padding: 12px 10px;
+        border: none !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        font-size: 0.85rem;
+        background: transparent !important;
+        gap: 12px;
+        word-break: break-word;
+    }
+
+    body.body-identite .table-identite tbody td:last-child {
+        border-bottom: none !important;
+    }
+
+    /* Libellés dynamiques à gauche */
+    body.body-identite .table-identite tbody td::before {
+        font-weight: 700;
+        color: #764ba2;
+        text-transform: uppercase;
+        font-size: 0.68rem;
+        letter-spacing: 0.4px;
+        text-align: left;
+        flex-shrink: 0;
+        max-width: 45%;
+    }
+
+    body.body-identite .table-identite tbody td:nth-child(1)::before  { content: "Nom"; }
+    body.body-identite .table-identite tbody td:nth-child(2)::before  { content: "Date de naissance"; }
+    body.body-identite .table-identite tbody td:nth-child(3)::before  { content: "Lieu de naissance"; }
+    body.body-identite .table-identite tbody td:nth-child(4)::before  { content: "Nom du père"; }
+    body.body-identite .table-identite tbody td:nth-child(5)::before  { content: "Naissance du père"; }
+    body.body-identite .table-identite tbody td:nth-child(6)::before  { content: "Profession du père"; }
+    body.body-identite .table-identite tbody td:nth-child(7)::before  { content: "Nom de la mère"; }
+    body.body-identite .table-identite tbody td:nth-child(8)::before  { content: "Naissance de la mère"; }
+    body.body-identite .table-identite tbody td:nth-child(9)::before  { content: "Profession de la mère"; }
+    body.body-identite .table-identite tbody td:nth-child(10)::before { content: "Nombre des frères"; }
+    body.body-identite .table-identite tbody td:nth-child(11)::before { content: "Rang"; }
+
+    /* Mise en valeur du nom */
+    body.body-identite .table-identite tbody td:nth-child(1) {
+        font-size: 1rem;
+        color: #764ba2;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.body-identite .table-identite tbody td {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 4px;
+    }
+
+    body.body-identite .table-identite tbody td::before {
+        max-width: 100%;
+    }
+}
+
+
+
+
+
+
+/* menu confession*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.confession {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ================= SECTION ================= */
+.conf {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    padding: 25px;
+    overflow: hidden;
+}
+
+/* ================= TABLE ================= */
+.conf table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* En-tête (première ligne) */
+.conf tr:first-child {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.conf th {
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.8rem;
+    padding: 16px 12px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Ligne de données */
+.conf tr:not(:first-child) {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+.conf tr:not(:first-child):hover {
+    background: #eef1ff;
+}
+
+.conf td {
+    padding: 16px 12px;
+    text-align: center;
+    color: #333;
+    font-size: 0.95rem;
+    border-bottom: 2px solid #e0e3f0;
+}
+
+.conf tr:not(:first-child) td {
+    border-right: 1px solid #e6e9f5;
+}
+.conf tr:not(:first-child) td:last-child {
+    border-right: none;
+}
+
+/* Colonne "Réligion" et "Le Repère" : mise en valeur */
+.conf tr:not(:first-child) td:nth-child(1) {
+    font-weight: 700;
+    color: #764ba2;
+}
+.conf tr:not(:first-child) td:nth-child(5) {
+    font-weight: 700;
+    color: #667eea;
+    font-style: italic;
+}
+
+/* ================= RESPONSIVE (MOBILE) ================= */
+@media (max-width: 768px) {
+    .conf {
+        padding: 15px;
+    }
+
+    .conf table,
+    .conf tr,
+    .conf td {
+        display: block;
+        width: 100%;
+    }
+
+    /* On masque la ligne d'en-tête */
+    .conf tr:first-child {
+        display: none;
+    }
+
+    /* Chaque ligne devient une "carte" */
+    .conf tr:not(:first-child) {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+        margin-bottom: 15px;
+        padding: 8px;
+        overflow: hidden;
+    }
+
+    .conf td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        padding: 12px 10px;
+        border: none !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        font-size: 0.9rem;
+    }
+
+    .conf td:last-child {
+        border-bottom: none !important;
+    }
+
+    /* Libellés dynamiques à gauche */
+    .conf td::before {
+        font-weight: 700;
+        color: #764ba2;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 0.4px;
+        margin-right: 15px;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    .conf td:nth-child(1)::before { content: "Réligion"; }
+    .conf td:nth-child(2)::before { content: "Date de Conversion"; }
+    .conf td:nth-child(3)::before { content: "Date de Baptême"; }
+    .conf td:nth-child(4)::before { content: "Fonction"; }
+    .conf td:nth-child(5)::before { content: "Le Repère"; }
+
+    /* Cellule vide : on affiche un tiret */
+    .conf td:nth-child(2):empty::after {
+        content: "—";
+        color: #aaa;
+    }
+}
+
+/* ================= PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    .conf td {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 4px;
+    }
+    .conf td::before {
+        margin-right: 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* scolarisation*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.scolarisation {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: #333;
+}
+
+/* ================= INTRO ================= */
+body.scolarisation .scolarisation-intro {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    color: #764ba2;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 16px 32px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    max-width: 100%;
+    transition: transform 0.3s ease;
+}
+
+body.scolarisation .scolarisation-intro:hover {
+    transform: scale(1.03);
+}
+
+/* ================= TABLEAU SCOLARITÉ ================= */
+body.scolarisation .tabsco {
+    width: 100%;
+    max-width: 1000px;
+}
+
+body.scolarisation .tabsco table {
+    width: 100%;
+    background: #ffffff;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* En-tête */
+body.scolarisation .tabsco thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+body.scolarisation .tabsco thead th {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 16px 14px;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+body.scolarisation .tabsco thead th:last-child {
+    border-right: none;
+}
+
+/* Corps */
+body.scolarisation .tabsco tbody tr {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+body.scolarisation .tabsco tbody tr:nth-child(even) {
+    background: #f1f3ff;
+}
+
+body.scolarisation .tabsco tbody tr:hover {
+    background: #e6ebff;
+}
+
+body.scolarisation .tabsco tbody td {
+    padding: 16px 14px;
+    text-align: center;
+    font-size: 0.92rem;
+    color: #333;
+    line-height: 1.5;
+    border-right: 1px solid #e6e9f5;
+    border-bottom: 1px solid #e6e9f5;
+    vertical-align: middle;
+}
+
+body.scolarisation .tabsco tbody tr:last-child td {
+    border-bottom: none;
+}
+
+body.scolarisation .tabsco tbody td:last-child {
+    border-right: none;
+}
+
+/* Mise en valeur : colonne Niveau */
+body.scolarisation .tabsco tbody td:nth-child(1) {
+    font-weight: 700;
+    color: #764ba2;
+    text-align: left;
+}
+
+/* Mise en valeur : colonne Année */
+body.scolarisation .tabsco tbody td:nth-child(3) {
+    font-weight: 700;
+    color: #667eea;
+    white-space: nowrap;
+}
+
+/* ================= DIPLÔMES ================= */
+body.scolarisation .diplome {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+body.scolarisation .diplome .diplome-titre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #eef1ff;
+    text-align: center;
+}
+
+body.scolarisation .diplome ol {
+    list-style: none;
+    counter-reset: diplome;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+body.scolarisation .diplome ol li {
+    counter-increment: diplome;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    background: #f8f9ff;
+    border-left: 4px solid #667eea;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    color: #333;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+body.scolarisation .diplome ol li:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.25);
+}
+
+body.scolarisation .diplome ol li::before {
+    content: counter(diplome);
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+body.scolarisation .diplome ol li strong {
+    color: #667eea;
+    font-weight: 700;
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+/* ================= GALERIE PHOTOS ================= */
+body.scolarisation .galerie {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+body.scolarisation .galerie .galerie-titre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #eef1ff;
+    text-align: center;
+}
+
+body.scolarisation .galerie .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+body.scolarisation .galerie .galerie-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: block;
+    cursor: pointer;
+    background: #eef1ff;
+}
+
+body.scolarisation .galerie .galerie-grid img:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 16px 35px rgba(102, 126, 234, 0.45);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 768px) {
+    body.scolarisation {
+        padding: 25px 14px;
+        gap: 22px;
+    }
+
+    body.scolarisation .scolarisation-intro {
+        font-size: 1rem;
+        padding: 14px 22px;
+    }
+
+    /* Tableau : cartes empilées */
+    body.scolarisation .tabsco table,
+    body.scolarisation .tabsco thead,
+    body.scolarisation .tabsco tbody,
+    body.scolarisation .tabsco tr,
+    body.scolarisation .tabsco td {
+        display: block;
+        width: 100%;
+    }
+
+    body.scolarisation .tabsco thead {
+        display: none;
+    }
+
+    body.scolarisation .tabsco tbody tr {
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+        margin-bottom: 16px;
+        padding: 6px;
+        overflow: hidden;
+    }
+
+    body.scolarisation .tabsco tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        padding: 12px 10px;
+        border: none !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        font-size: 0.88rem;
+        gap: 12px;
+        background: transparent !important;
+    }
+
+    body.scolarisation .tabsco tbody td:last-child {
+        border-bottom: none !important;
+    }
+
+    body.scolarisation .tabsco tbody td::before {
+        font-weight: 700;
+        color: #764ba2;
+        text-transform: uppercase;
+        font-size: 0.7rem;
+        letter-spacing: 0.4px;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    body.scolarisation .tabsco tbody td:nth-child(1)::before { content: "Niveau"; }
+    body.scolarisation .tabsco tbody td:nth-child(2)::before { content: "Établissement"; }
+    body.scolarisation .tabsco tbody td:nth-child(3)::before { content: "Année"; }
+
+    body.scolarisation .tabsco tbody td:nth-child(1) {
+        text-align: right;
+    }
+
+    /* Diplômes */
+    body.scolarisation .diplome {
+        padding: 20px 18px;
+    }
+
+    body.scolarisation .diplome ol li {
+        font-size: 0.85rem;
+        padding: 12px 14px;
+        flex-wrap: wrap;
+    }
+
+    /* Galerie */
+    body.scolarisation .galerie {
+        padding: 20px 18px;
+    }
+
+    body.scolarisation .galerie .galerie-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.scolarisation .tabsco tbody td {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 4px;
+    }
+
+    body.scolarisation .tabsco tbody td:nth-child(1) {
+        text-align: left;
+    }
+
+    body.scolarisation .diplome ol li strong {
+        margin-left: 0;
+    }
+
+    body.scolarisation .galerie .galerie-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.formations {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: #333;
+}
+
+/* ================= INTRO ================= */
+body.formations .formations-intro {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    color: #764ba2;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 16px 32px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    max-width: 100%;
+    transition: transform 0.3s ease;
+}
+
+body.formations .formations-intro:hover {
+    transform: scale(1.03);
+}
+
+/* ================= TABLEAU FORMATIONS ================= */
+body.formations .tabform {
+    width: 100%;
+    max-width: 1100px;
+}
+
+body.formations .tabform table {
+    width: 100%;
+    background: #ffffff;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* En-tête */
+body.formations .tabform thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+body.formations .tabform thead th {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 16px 14px;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+body.formations .tabform thead th:last-child {
+    border-right: none;
+}
+
+/* Corps */
+body.formations .tabform tbody tr {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+body.formations .tabform tbody tr:nth-child(even) {
+    background: #f1f3ff;
+}
+
+body.formations .tabform tbody tr:hover {
+    background: #e6ebff;
+}
+
+body.formations .tabform tbody td {
+    padding: 15px 14px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.5;
+    border-right: 1px solid #e6e9f5;
+    border-bottom: 1px solid #e6e9f5;
+    vertical-align: middle;
+}
+
+body.formations .tabform tbody tr:last-child td {
+    border-bottom: none;
+}
+
+body.formations .tabform tbody td:last-child {
+    border-right: none;
+}
+
+/* Colonne Formation : gras violet */
+body.formations .tabform tbody td:nth-child(1) {
+    font-weight: 700;
+    color: #764ba2;
+    text-align: left;
+}
+
+/* Colonne Date : gras bleu */
+body.formations .tabform tbody td:nth-child(3) {
+    font-weight: 700;
+    color: #667eea;
+    white-space: nowrap;
+}
+
+/* Colonne Contact : style téléphone */
+body.formations .tabform tbody td:nth-child(4) {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #2a5298;
+    white-space: nowrap;
+}
+
+/* ================= GALERIE PHOTOS ================= */
+body.formations .galerie {
+    width: 100%;
+    max-width: 1100px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+body.formations .galerie .galerie-titre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #eef1ff;
+    text-align: center;
+}
+
+body.formations .galerie .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+body.formations .galerie .galerie-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: block;
+    cursor: pointer;
+    background: #eef1ff;
+}
+
+body.formations .galerie .galerie-grid img:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 16px 35px rgba(102, 126, 234, 0.45);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 900px) {
+    body.formations .tabform thead th {
+        font-size: 0.75rem;
+        padding: 12px 10px;
+    }
+
+    body.formations .tabform tbody td {
+        font-size: 0.82rem;
+        padding: 12px 10px;
+    }
+}
+
+/* ================= RESPONSIVE : MOBILE (cartes empilées) ================= */
+@media (max-width: 768px) {
+    body.formations {
+        padding: 25px 14px;
+        gap: 22px;
+    }
+
+    body.formations .formations-intro {
+        font-size: 1rem;
+        padding: 14px 22px;
+    }
+
+    body.formations .tabform table,
+    body.formations .tabform thead,
+    body.formations .tabform tbody,
+    body.formations .tabform tr,
+    body.formations .tabform td {
+        display: block;
+        width: 100%;
+    }
+
+    body.formations .tabform thead {
+        display: none;
+    }
+
+    body.formations .tabform tbody tr {
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+        margin-bottom: 16px;
+        padding: 6px;
+        overflow: hidden;
+    }
+
+    body.formations .tabform tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        padding: 12px 10px;
+        border: none !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        font-size: 0.88rem;
+        gap: 12px;
+        background: transparent !important;
+    }
+
+    body.formations .tabform tbody td:last-child {
+        border-bottom: none !important;
+    }
+
+    body.formations .tabform tbody td::before {
+        font-weight: 700;
+        color: #764ba2;
+        text-transform: uppercase;
+        font-size: 0.7rem;
+        letter-spacing: 0.4px;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    body.formations .tabform tbody td:nth-child(1)::before { content: "Formation"; }
+    body.formations .tabform tbody td:nth-child(2)::before { content: "Centre"; }
+    body.formations .tabform tbody td:nth-child(3)::before { content: "Date"; }
+    body.formations .tabform tbody td:nth-child(4)::before { content: "Contact"; }
+
+    body.formations .tabform tbody td:nth-child(1) {
+        text-align: right;
+    }
+
+    /* Galerie */
+    body.formations .galerie {
+        padding: 20px 18px;
+    }
+
+    body.formations .galerie .galerie-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.formations .tabform tbody td {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 4px;
+    }
+
+    body.formations .tabform tbody td:nth-child(1) {
+        text-align: left;
+    }
+
+    body.formations .galerie .galerie-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
+
+/* formation*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.formations {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: #333;
+}
+
+/* ================= INTRO ================= */
+body.formations .formations-intro {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    color: #764ba2;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 16px 32px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    max-width: 100%;
+    transition: transform 0.3s ease;
+}
+
+body.formations .formations-intro:hover {
+    transform: scale(1.03);
+}
+
+/* ================= TABLEAU FORMATIONS ================= */
+body.formations .tabform {
+    width: 100%;
+    max-width: 1100px;
+}
+
+body.formations .tabform table {
+    width: 100%;
+    background: #ffffff;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* En-tête */
+body.formations .tabform thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+body.formations .tabform thead th {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 16px 14px;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+body.formations .tabform thead th:last-child {
+    border-right: none;
+}
+
+/* Corps */
+body.formations .tabform tbody tr {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+body.formations .tabform tbody tr:nth-child(even) {
+    background: #f1f3ff;
+}
+
+body.formations .tabform tbody tr:hover {
+    background: #e6ebff;
+}
+
+body.formations .tabform tbody td {
+    padding: 15px 14px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.5;
+    border-right: 1px solid #e6e9f5;
+    border-bottom: 1px solid #e6e9f5;
+    vertical-align: middle;
+}
+
+body.formations .tabform tbody tr:last-child td {
+    border-bottom: none;
+}
+
+body.formations .tabform tbody td:last-child {
+    border-right: none;
+}
+
+/* Colonne Formation : gras violet */
+body.formations .tabform tbody td:nth-child(1) {
+    font-weight: 700;
+    color: #764ba2;
+    text-align: left;
+}
+
+/* Colonne Date : gras bleu */
+body.formations .tabform tbody td:nth-child(3) {
+    font-weight: 700;
+    color: #667eea;
+    white-space: nowrap;
+}
+
+/* Colonne Contact : style téléphone */
+body.formations .tabform tbody td:nth-child(4) {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #2a5298;
+    white-space: nowrap;
+}
+
+/* ================= GALERIE PHOTOS ================= */
+body.formations .galerie {
+    width: 100%;
+    max-width: 1100px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+body.formations .galerie .galerie-titre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #eef1ff;
+    text-align: center;
+}
+
+body.formations .galerie .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+body.formations .galerie .galerie-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: block;
+    cursor: pointer;
+    background: #eef1ff;
+}
+
+body.formations .galerie .galerie-grid img:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 16px 35px rgba(102, 126, 234, 0.45);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 900px) {
+    body.formations .tabform thead th {
+        font-size: 0.75rem;
+        padding: 12px 10px;
+    }
+
+    body.formations .tabform tbody td {
+        font-size: 0.82rem;
+        padding: 12px 10px;
+    }
+}
+
+/* ================= RESPONSIVE : MOBILE (cartes empilées) ================= */
+@media (max-width: 768px) {
+    body.formations {
+        padding: 25px 14px;
+        gap: 22px;
+    }
+
+    body.formations .formations-intro {
+        font-size: 1rem;
+        padding: 14px 22px;
+    }
+
+    body.formations .tabform table,
+    body.formations .tabform thead,
+    body.formations .tabform tbody,
+    body.formations .tabform tr,
+    body.formations .tabform td {
+        display: block;
+        width: 100%;
+    }
+
+    body.formations .tabform thead {
+        display: none;
+    }
+
+    body.formations .tabform tbody tr {
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+        margin-bottom: 16px;
+        padding: 6px;
+        overflow: hidden;
+    }
+
+    body.formations .tabform tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        padding: 12px 10px;
+        border: none !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        font-size: 0.88rem;
+        gap: 12px;
+        background: transparent !important;
+    }
+
+    body.formations .tabform tbody td:last-child {
+        border-bottom: none !important;
+    }
+
+    body.formations .tabform tbody td::before {
+        font-weight: 700;
+        color: #764ba2;
+        text-transform: uppercase;
+        font-size: 0.7rem;
+        letter-spacing: 0.4px;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    body.formations .tabform tbody td:nth-child(1)::before { content: "Formation"; }
+    body.formations .tabform tbody td:nth-child(2)::before { content: "Centre"; }
+    body.formations .tabform tbody td:nth-child(3)::before { content: "Date"; }
+    body.formations .tabform tbody td:nth-child(4)::before { content: "Contact"; }
+
+    body.formations .tabform tbody td:nth-child(1) {
+        text-align: right;
+    }
+
+    /* Galerie */
+    body.formations .galerie {
+        padding: 20px 18px;
+    }
+
+    body.formations .galerie .galerie-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.formations .tabform tbody td {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 4px;
+    }
+
+    body.formations .tabform tbody td:nth-child(1) {
+        text-align: left;
+    }
+
+    body.formations .galerie .galerie-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Experience */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.exp {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: #333;
+}
+
+/* ================= INTRO ================= */
+body.exp .exp-intro {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    color: #764ba2;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 16px 32px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    max-width: 100%;
+    transition: transform 0.3s ease;
+}
+
+body.exp .exp-intro:hover {
+    transform: scale(1.03);
+}
+
+/* ================= LISTE EXPÉRIENCES ================= */
+body.exp .listexp {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+body.exp .listexp ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ---------- Catégories (Technicien, Informaticien, Leadership) ---------- */
+body.exp .listexp ul li.categorie {
+    margin-top: 14px;
+    padding: 14px 18px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.35);
+    position: relative;
+    padding-left: 48px;
+    transition: transform 0.25s ease;
+}
+
+body.exp .listexp ul li.categorie:first-child {
+    margin-top: 0;
+}
+
+body.exp .listexp ul li.categorie:hover {
+    transform: translateX(6px);
+}
+
+body.exp .listexp ul li.categorie::before {
+    content: "●";
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: #ffd700;
+}
+
+body.exp .listexp ul li.categorie strong {
+    font-weight: 700;
+}
+
+/* ---------- Items de détail ---------- */
+body.exp .listexp ul li:not(.categorie) {
+    padding: 12px 18px 12px 48px;
+    background: #f8f9ff;
+    border-left: 4px solid #667eea;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    color: #333;
+    line-height: 1.5;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+body.exp .listexp ul li:not(.categorie):hover {
+    transform: translateX(6px);
+    background: #eef1ff;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+}
+
+body.exp .listexp ul li:not(.categorie)::before {
+    content: "✓";
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2ecc71;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+/* Années en gras bleu */
+body.exp .listexp ul li:not(.categorie) span {
+    color: #667eea;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ================= GALERIE PHOTOS ================= */
+body.exp .galerie {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+body.exp .galerie .galerie-titre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #eef1ff;
+    text-align: center;
+}
+
+body.exp .galerie .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+body.exp .galerie .galerie-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: block;
+    cursor: pointer;
+    background: #eef1ff;
+}
+
+body.exp .galerie .galerie-grid img:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 16px 35px rgba(102, 126, 234, 0.45);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 768px) {
+    body.exp {
+        padding: 25px 14px;
+        gap: 22px;
+    }
+
+    body.exp .exp-intro {
+        font-size: 1rem;
+        padding: 14px 22px;
+    }
+
+    body.exp .listexp {
+        padding: 20px 18px;
+    }
+
+    body.exp .listexp ul li.categorie {
+        font-size: 0.95rem;
+        padding: 12px 14px 12px 42px;
+    }
+
+    body.exp .listexp ul li:not(.categorie) {
+        font-size: 0.85rem;
+        padding: 10px 14px 10px 42px;
+    }
+
+    body.exp .galerie {
+        padding: 20px 18px;
+    }
+
+    body.exp .galerie .galerie-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.exp .listexp ul li.categorie {
+        font-size: 0.85rem;
+        padding-left: 38px;
+    }
+
+    body.exp .listexp ul li:not(.categorie) {
+        font-size: 0.8rem;
+        padding-left: 38px;
+    }
+
+    body.exp .galerie .galerie-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+/* politique*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.politique {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+/* ================= SECTION ================= */
+body.politique .poli {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* ================= TABLEAU ================= */
+body.politique .poli table {
+    width: 100%;
+    background: #ffffff;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    table-layout: fixed;
+}
+
+/* ---------- En-tête ---------- */
+body.politique .poli tr:first-child {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+body.politique .poli th {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 18px 14px;
+    text-align: center;
+    vertical-align: middle;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+    line-height: 1.4;
+}
+
+body.politique .poli th:last-child {
+    border-right: none;
+}
+
+/* ---------- Ligne de données ---------- */
+body.politique .poli tr:not(:first-child) {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+body.politique .poli tr:not(:first-child):hover {
+    background: #eef1ff;
+}
+
+body.politique .poli td {
+    padding: 20px 14px;
+    text-align: center;
+    color: #333;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    vertical-align: middle;
+    border-right: 1px solid #e6e9f5;
+    word-wrap: break-word;
+}
+
+body.politique .poli td:last-child {
+    border-right: none;
+}
+
+/* ---------- Colonne "Mon Parti Politique" ---------- */
+body.politique .poli tr:not(:first-child) td:nth-child(1) {
+    font-weight: 700;
+    color: #764ba2;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    background: #f3f0ff;
+}
+
+/* ---------- Colonne "Système Politique" ---------- */
+body.politique .poli tr:not(:first-child) td:nth-child(2) {
+    font-weight: 700;
+    color: #667eea;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+/* ---------- Liste des repères politiques ---------- */
+body.politique .poli td ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+    padding: 4px 0;
+}
+
+body.politique .poli td ul li {
+    position: relative;
+    padding: 10px 14px 10px 38px;
+    background: #f8f9ff;
+    border-left: 4px solid #667eea;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    color: #333;
+    font-weight: 500;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+body.politique .poli td ul li:hover {
+    transform: translateX(5px);
+    background: #eef1ff;
+    box-shadow: 0 6px 18px rgba(102, 126, 234, 0.25);
+}
+
+body.politique .poli td ul li::before {
+    content: "★";
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffd700;
+    font-size: 0.95rem;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 900px) {
+    body.politique {
+        padding: 30px 16px;
+    }
+
+    body.politique .poli th {
+        font-size: 0.75rem;
+        padding: 14px 10px;
+    }
+
+    body.politique .poli td {
+        font-size: 0.85rem;
+        padding: 16px 10px;
+    }
+
+    body.politique .poli td ul li {
+        font-size: 0.8rem;
+        padding: 8px 10px 8px 32px;
+    }
+}
+
+/* ================= RESPONSIVE : MOBILE (cartes empilées) ================= */
+@media (max-width: 768px) {
+    body.politique {
+        padding: 25px 12px;
+        justify-content: flex-start;
+    }
+
+    body.politique .poli table,
+    body.politique .poli tr,
+    body.politique .poli td {
+        display: block;
+        width: 100%;
+    }
+
+    /* On masque la ligne d'en-tête */
+    body.politique .poli tr:first-child {
+        display: none;
+    }
+
+    /* Chaque ligne devient une carte */
+    body.politique .poli tr:not(:first-child) {
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+        padding: 8px;
+        overflow: hidden;
+    }
+
+    body.politique .poli td {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        padding: 14px 12px;
+        border: none !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        font-size: 0.9rem;
+        background: transparent !important;
+        gap: 8px;
+    }
+
+    body.politique .poli td:last-child {
+        border-bottom: none !important;
+    }
+
+    /* Libellés dynamiques au-dessus */
+    body.politique .poli td::before {
+        font-weight: 700;
+        color: #764ba2;
+        text-transform: uppercase;
+        font-size: 0.7rem;
+        letter-spacing: 0.4px;
+    }
+
+    body.politique .poli td:nth-child(1)::before { content: "Mon Parti Politique"; }
+    body.politique .poli td:nth-child(2)::before { content: "Système Politique de Préférence"; }
+    body.politique .poli td:nth-child(3)::before { content: "Mes Repères Politiques"; }
+
+    /* La liste reste bien alignée sur mobile */
+    body.politique .poli td ul {
+        width: 100%;
+        gap: 6px;
+    }
+
+    body.politique .poli td ul li {
+        font-size: 0.82rem;
+        padding: 8px 10px 8px 32px;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.politique .poli td {
+        font-size: 0.82rem;
+        padding: 12px 10px;
+    }
+
+    body.politique .poli td ul li {
+        font-size: 0.78rem;
+        padding: 7px 8px 7px 28px;
+    }
+
+    body.politique .poli td ul li::before {
+        left: 10px;
+        font-size: 0.8rem;
+    }
+}
+
+
+
+
+
+/* LOISIRS*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body.loisir {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: #333;
+}
+
+/* ================= INTRO ================= */
+body.loisir .loisir-intro {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    color: #764ba2;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 16px 32px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    max-width: 100%;
+    transition: transform 0.3s ease;
+}
+
+body.loisir .loisir-intro:hover {
+    transform: scale(1.03);
+}
+
+/* ================= GRILLE DES 3 SECTIONS ================= */
+body.loisir .loisir-grid {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Carte générique */
+body.loisir .loisir-grid > section {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 22px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+body.loisir .loisir-grid > section:hover {
+    transform: translateY(-6px);
+}
+
+body.loisir .loisir-grid > section.loi:hover   { box-shadow: 0 20px 45px rgba(102, 126, 234, 0.55); }
+body.loisir .loisir-grid > section.spoir:hover { box-shadow: 0 20px 45px rgba(46, 204, 113, 0.55); }
+body.loisir .loisir-grid > section.jeux:hover  { box-shadow: 0 20px 45px rgba(255, 107, 107, 0.55); }
+
+/* Titre de chaque section */
+body.loisir .loisir-grid .titre-section {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 3px solid #eef1ff;
+}
+
+/* Couleur de titre différente par section */
+body.loisir .loisir-grid .loi .titre-section   { color: #667eea; border-bottom-color: #e6ebff; }
+body.loisir .loisir-grid .spoir .titre-section { color: #27ae60; border-bottom-color: #e0f7ea; }
+body.loisir .loisir-grid .jeux .titre-section  { color: #e74c3c; border-bottom-color: #fde5e2; }
+
+/* ================= LISTES ORDONNÉES ================= */
+body.loisir .loisir-grid ol {
+    list-style: none;
+    counter-reset: item;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+body.loisir .loisir-grid ol li {
+    counter-increment: item;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    background: #f8f9ff;
+    border-left: 4px solid #667eea;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    color: #333;
+    font-weight: 500;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+body.loisir .loisir-grid ol li:hover {
+    transform: translateX(6px);
+    background: #eef1ff;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.25);
+}
+
+body.loisir .loisir-grid ol li::before {
+    content: counter(item);
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Couleurs par section */
+body.loisir .loisir-grid .spoir ol li {
+    border-left-color: #27ae60;
+    background: #f4fdf8;
+}
+body.loisir .loisir-grid .spoir ol li:hover {
+    background: #e6f9ef;
+    box-shadow: 0 8px 20px rgba(46, 204, 113, 0.25);
+}
+body.loisir .loisir-grid .spoir ol li::before {
+    background: linear-gradient(135deg, #27ae60, #1e8449);
+}
+
+body.loisir .loisir-grid .jeux ol li {
+    border-left-color: #e74c3c;
+    background: #fef5f4;
+}
+body.loisir .loisir-grid .jeux ol li:hover {
+    background: #fde5e2;
+    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.25);
+}
+body.loisir .loisir-grid .jeux ol li::before {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+/* ================= GALERIE PHOTOS ================= */
+body.loisir .galerie {
+    width: 100%;
+    max-width: 1100px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+body.loisir .galerie .galerie-titre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #764ba2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #eef1ff;
+    text-align: center;
+}
+
+body.loisir .galerie .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+body.loisir .galerie .galerie-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: block;
+    cursor: pointer;
+    background: #eef1ff;
+}
+
+body.loisir .galerie .galerie-grid img:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 16px 35px rgba(102, 126, 234, 0.45);
+}
+
+/* ================= RESPONSIVE : TABLETTE ================= */
+@media (max-width: 900px) {
+    body.loisir .loisir-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+    }
+
+    body.loisir .loisir-grid > section {
+        padding: 20px 18px;
+    }
+
+    body.loisir .loisir-grid .titre-section {
+        font-size: 1rem;
+    }
+
+    body.loisir .loisir-grid ol li {
+        font-size: 0.85rem;
+        padding: 10px 14px;
+    }
+}
+
+/* ================= RESPONSIVE : MOBILE ================= */
+@media (max-width: 768px) {
+    body.loisir {
+        padding: 25px 14px;
+        gap: 22px;
+    }
+
+    body.loisir .loisir-intro {
+        font-size: 1rem;
+        padding: 14px 22px;
+    }
+
+    body.loisir .loisir-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body.loisir .galerie {
+        padding: 20px 18px;
+    }
+
+    body.loisir .galerie .galerie-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+/* ================= TRÈS PETITS ÉCRANS ================= */
+@media (max-width: 400px) {
+    body.loisir .loisir-grid > section {
+        padding: 18px 14px;
+    }
+
+    body.loisir .loisir-grid ol li {
+        font-size: 0.8rem;
+        padding: 9px 12px;
+        gap: 10px;
+    }
+
+    body.loisir .loisir-grid ol li::before {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+    }
+
+    body.loisir .galerie .galerie-grid {
+        grid-template-columns: 1fr;
+    }
+}
