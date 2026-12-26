@@ -507,176 +507,66 @@ body.body-identite .table-identite tbody td.col-freres {
 
 
 
-/* menu confession*/
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body.confession {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-}
-
-/* ================= SECTION ================= */
-.conf {
-    width: 100%;
-    max-width: 1000px;
-    background: #ffffff;
-    border-radius: 16px;
-    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
-    padding: 25px;
-    overflow: hidden;
-}
-
-/* ================= TABLE ================= */
-.conf table {
-    width: 100%;
-    border-collapse: collapse;
-    border-radius: 12px;
-    overflow: hidden;
-}
-
-/* En-tête (première ligne) */
-.conf tr:first-child {
-    background: linear-gradient(135deg, #667eea, #764ba2);
-}
-
-.conf th {
-    color: #ffffff;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    font-size: 0.8rem;
-    padding: 16px 12px;
-    text-align: center;
-    white-space: nowrap;
-}
-
-/* Ligne de données */
-.conf tr:not(:first-child) {
-    background: #f8f9ff;
-    transition: background 0.3s ease;
-}
-
-.conf tr:not(:first-child):hover {
-    background: #eef1ff;
-}
-
-.conf td {
-    padding: 16px 12px;
-    text-align: center;
-    color: #333;
-    font-size: 0.95rem;
-    border-bottom: 2px solid #e0e3f0;
-}
-
-.conf tr:not(:first-child) td {
-    border-right: 1px solid #e6e9f5;
-}
-.conf tr:not(:first-child) td:last-child {
-    border-right: none;
-}
-
-/* Colonne "Réligion" et "Le Repère" : mise en valeur */
-.conf tr:not(:first-child) td:nth-child(1) {
-    font-weight: 700;
-    color: #764ba2;
-}
-.conf tr:not(:first-child) td:nth-child(5) {
-    font-weight: 700;
-    color: #667eea;
-    font-style: italic;
-}
-
-/* ================= RESPONSIVE (MOBILE) ================= */
+/* ================= FIX MOBILE CONFESSION ================= */
 @media (max-width: 768px) {
-    .conf {
-        padding: 15px;
+    body.confession {
+        align-items: flex-start !important;
     }
-
+    .conf {
+        padding: 15px !important;
+    }
     .conf table,
+    .conf tbody,
     .conf tr,
     .conf td {
-        display: block;
-        width: 100%;
+        display: block !important;
+        width: 100% !important;
     }
-
-    /* On masque la ligne d'en-tête */
-    .conf tr:first-child {
-        display: none;
+    .conf thead {
+        display: none !important;
     }
-
-    /* Chaque ligne devient une "carte" */
+    .conf tbody tr,
+    .conf tbody tr:first-child,
     .conf tr:not(:first-child) {
-        background: #ffffff;
-        border-radius: 12px;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
-        margin-bottom: 15px;
-        padding: 8px;
-        overflow: hidden;
+        display: block !important;
+        background: #ffffff !important;
+        border-radius: 12px !important;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important;
+        margin-bottom: 15px !important;
+        padding: 8px !important;
+        overflow: hidden !important;
     }
-
-    .conf td {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        text-align: right;
-        padding: 12px 10px;
+    .conf td,
+    .conf tbody td {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        text-align: right !important;
+        padding: 12px 10px !important;
         border: none !important;
         border-bottom: 1px solid #f0f0f0 !important;
-        font-size: 0.9rem;
+        font-size: 0.9rem !important;
+        background: transparent !important;
+        gap: 12px !important;
     }
-
     .conf td:last-child {
         border-bottom: none !important;
     }
-
-    /* Libellés dynamiques à gauche */
     .conf td::before {
-        font-weight: 700;
-        color: #764ba2;
-        text-transform: uppercase;
-        font-size: 0.75rem;
-        letter-spacing: 0.4px;
-        margin-right: 15px;
-        text-align: left;
-        flex-shrink: 0;
+        font-weight: 700 !important;
+        color: #764ba2 !important;
+        text-transform: uppercase !important;
+        font-size: 0.75rem !important;
+        letter-spacing: 0.4px !important;
+        text-align: left !important;
+        flex-shrink: 0 !important;
     }
-
-    .conf td:nth-child(1)::before { content: "Réligion"; }
-    .conf td:nth-child(2)::before { content: "Date de Conversion"; }
-    .conf td:nth-child(3)::before { content: "Date de Baptême"; }
-    .conf td:nth-child(4)::before { content: "Fonction"; }
-    .conf td:nth-child(5)::before { content: "Le Repère"; }
-
-    /* Cellule vide : on affiche un tiret */
-    .conf td:nth-child(2):empty::after {
-        content: "—";
-        color: #aaa;
-    }
+    .conf td:nth-child(1)::before { content: "Religion" !important; }
+    .conf td:nth-child(2)::before { content: "Date de Conversion" !important; }
+    .conf td:nth-child(3)::before { content: "Date de Baptême" !important; }
+    .conf td:nth-child(4)::before { content: "Fonction" !important; }
+    .conf td:nth-child(5)::before { content: "Le Repère" !important; }
 }
-
-/* ================= PETITS ÉCRANS ================= */
-@media (max-width: 400px) {
-    .conf td {
-        flex-direction: column;
-        align-items: flex-start;
-        text-align: left;
-        gap: 4px;
-    }
-    .conf td::before {
-        margin-right: 0;
-    }
-}
-
 
 
 
